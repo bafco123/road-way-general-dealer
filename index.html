@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Road Way General Dealer | Everyday Essentials in Semonkong, Lesotho</title>
+  <meta name="description" content="Road Way General Dealer is a local shop in Semonkong, Ha Sethuwa, Majoe, Maseru District, Lesotho, selling crisps, drinks, sweets, biscuits and everyday household essentials. Call 57284466.">
+  <meta name="theme-color" content="#1457d9">
+
+  <!-- Social sharing preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Road Way General Dealer | Semonkong, Lesotho">
+  <meta property="og:description" content="Everyday essentials, closer to home. Snacks, drinks, sweets, biscuits and household goods in Semonkong.">
+
+  <!-- Simple blue favicon (no extra file needed) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231457d9'/%3E%3Cpath d='M32 12 L50 32 L38 32 L38 52 L26 52 L26 32 L14 32 Z' fill='white'/%3E%3C/svg%3E">
+
+  <!-- Fonts: if offline, the browser falls back to clean system fonts automatically -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+/* =========================================================
+   ROAD WAY GENERAL DEALER: stylesheet
+   Brand colours are CSS variables. Change them here to
+   restyle the whole site.
+   ========================================================= */
+:root {
+  --blue: #1457d9;
+  --blue-deep: #0d3a96;
+  --navy: #0a1f44;
+  --sky: #e9f1fd;
+  --line-yellow: #f5c518;
+  --ink: #1b2740;
+  --muted: #53607a;
+  --white: #ffffff;
+  --border: #d5e0f3;
+
+  --font-head: "Bricolage Grotesque", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  --font-body: "Figtree", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+
+  --radius: 14px;
+  --header-h: 72px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: var(--header-h); }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--ink);
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--blue); }
+ul { margin: 0; padding: 0; list-style: none; }
+
+h1, h2, h3 { font-family: var(--font-head); line-height: 1.12; margin: 0 0 .6em; color: var(--navy); letter-spacing: -0.015em; }
+h2 { font-size: clamp(1.9rem, 4vw, 2.75rem); font-weight: 800; }
+h3 { font-size: 1.3rem; font-weight: 700; }
+p { margin: 0 0 1em; }
+
+.container { width: min(1160px, 100% - 2.5rem); margin-inline: auto; }
+
+.visually-hidden {
+  position: absolute !important; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+.skip-link {
+  position: absolute; left: 1rem; top: -4rem; z-index: 200;
+  background: var(--navy); color: #fff; padding: .6rem 1rem; border-radius: 8px;
+  transition: top .2s;
+}
+.skip-link:focus { top: 1rem; }
+
+:focus-visible { outline: 3px solid var(--line-yellow); outline-offset: 3px; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  padding: .85rem 1.5rem; border-radius: 999px; border: 2px solid transparent;
+  font: 600 1rem/1 var(--font-body); text-decoration: none; cursor: pointer;
+  transition: background-color .2s, color .2s, border-color .2s, transform .2s;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn:active { transform: translateY(0); }
+.btn-primary { background: var(--blue); color: #fff; }
+.btn-primary:hover { background: var(--blue-deep); }
+.btn-light { background: #fff; color: var(--blue-deep); }
+.btn-light:hover { background: var(--sky); }
+.btn-outline { border-color: rgba(255,255,255,.7); color: #fff; }
+.btn-outline:hover { background: rgba(255,255,255,.14); border-color: #fff; }
+.btn-whatsapp { background: #128c4a; color: #fff; }
+.btn-whatsapp:hover { background: #0d6e3a; }
+.btn-call { background: var(--blue); color: #fff; padding: .7rem 1.2rem; }
+.btn-call:hover { background: var(--blue-deep); }
+.btn-block { width: 100%; }
+
+/* ---------- Header ---------- */
+.site-header {
+  position: sticky; top: 0; z-index: 100; height: var(--header-h);
+  background: rgba(255,255,255,.96); backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+  transition: box-shadow .25s;
+}
+.site-header.is-scrolled { box-shadow: 0 6px 24px rgba(10,31,68,.1); }
+.header-inner { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+
+.logo { display: flex; align-items: center; gap: .65rem; text-decoration: none; color: var(--blue); }
+.logo-mark { width: 42px; height: 42px; flex: none; }
+.logo-text { display: flex; flex-direction: column; line-height: 1.05; color: var(--navy); }
+.logo-text strong { font-family: var(--font-head); font-size: 1.3rem; font-weight: 800; letter-spacing: -0.02em; }
+.logo-text span { font-size: .78rem; font-weight: 600; color: var(--muted); letter-spacing: .02em; }
+
+.primary-nav { display: flex; align-items: center; gap: 1.5rem; }
+.primary-nav ul { display: flex; gap: .25rem; }
+.primary-nav ul a {
+  display: block; padding: .5rem .8rem; border-radius: 8px;
+  color: var(--ink); text-decoration: none; font-weight: 500;
+  transition: background-color .2s, color .2s;
+}
+.primary-nav ul a:hover { background: var(--sky); color: var(--blue-deep); }
+.primary-nav ul a.is-active { color: var(--blue); font-weight: 600; box-shadow: inset 0 -3px 0 var(--line-yellow); border-radius: 8px 8px 0 0; }
+
+.menu-toggle {
+  display: none; width: 46px; height: 46px; border: 1px solid var(--border);
+  background: #fff; border-radius: 10px; cursor: pointer; padding: 0;
+  flex-direction: column; align-items: center; justify-content: center; gap: 5px;
+}
+.menu-toggle .bar { width: 22px; height: 2.5px; background: var(--navy); border-radius: 2px; transition: transform .25s, opacity .2s; }
+.menu-toggle[aria-expanded="true"] .bar:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+.menu-toggle[aria-expanded="true"] .bar:nth-child(2) { opacity: 0; }
+.menu-toggle[aria-expanded="true"] .bar:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative; color: #fff; overflow: hidden;
+  background:
+    radial-gradient(900px 500px at 85% 0%, rgba(255,255,255,.12), transparent 60%),
+    linear-gradient(135deg, var(--blue) 0%, var(--blue-deep) 55%, var(--navy) 100%);
+  padding: clamp(3rem, 7vw, 5.5rem) 0 clamp(4rem, 8vw, 6.5rem);
+}
+.hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; }
+.hero h1 { color: #fff; font-size: clamp(2.5rem, 6.2vw, 4.6rem); font-weight: 800; letter-spacing: -0.03em; margin-bottom: .45em; }
+.hero-badge {
+  display: inline-block; margin-bottom: 1.2rem; padding: .4rem .9rem; border-radius: 999px;
+  background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.28);
+  font-size: .92rem; font-weight: 500;
+}
+.hero-lead { font-size: clamp(1.1rem, 2vw, 1.3rem); max-width: 34rem; color: #e3ecff; margin-bottom: 1.8rem; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: .9rem; }
+
+.hero-photo { aspect-ratio: 4 / 3; box-shadow: 0 30px 60px rgba(4,14,38,.45); border: 6px solid #fff; }
+
+/* One deliberate moment: the hero builds in on page load, and the road line "paints" itself. */
+.hero-copy > * { animation: rise .7s cubic-bezier(.2,.7,.2,1) both; }
+.hero-copy > :nth-child(2) { animation-delay: .08s; }
+.hero-copy > :nth-child(3) { animation-delay: .16s; }
+.hero-copy > :nth-child(4) { animation-delay: .24s; }
+.hero-photo { animation: rise .8s .2s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
+
+.lane-line {
+  position: absolute; left: 0; right: 0; bottom: 1.6rem; height: 6px; overflow: hidden;
+}
+.lane-line::before {
+  content: ""; position: absolute; inset: 0;
+  background: repeating-linear-gradient(90deg, var(--line-yellow) 0 56px, transparent 56px 104px);
+  clip-path: inset(0 100% 0 0);
+  animation: paint 1.6s .5s ease-out forwards;
+}
+@keyframes paint { to { clip-path: inset(0 0 0 0); } }
+
+/* ---------- Sections ---------- */
+.section { padding: clamp(3.5rem, 8vw, 6rem) 0; }
+.section-tint { background: var(--sky); }
+.section-dark { background: var(--navy); color: #dbe6fb; }
+.section-head { max-width: 40rem; margin-bottom: 2.5rem; }
+.section-head h2 { margin-bottom: .4em; }
+.section-head p { color: var(--muted); font-size: 1.1rem; }
+
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
+.split-copy p { max-width: 38rem; }
+.split-photo { aspect-ratio: 4 / 3; }
+
+.fact-list { display: flex; flex-wrap: wrap; gap: .75rem 2rem; margin-top: 1.5rem; padding-top: 1.25rem; border-top: 2px dashed var(--border); }
+.fact-list li { font-weight: 600; color: var(--navy); }
+.fact-list span { display: block; font-size: .85rem; font-weight: 500; color: var(--muted); }
+
+/* ---------- Image placeholders ---------- */
+.ph {
+  position: relative; margin: 0; overflow: hidden; border-radius: var(--radius);
+  background: linear-gradient(135deg, #cfe0fb, #a9c6f5);
+}
+.ph img { width: 100%; height: 100%; object-fit: cover; }
+/* Shown automatically if an image file is missing or renamed */
+.ph.is-missing img { display: none; }
+.ph.is-missing::after {
+  content: attr(data-label); white-space: pre-line; text-align: center;
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  padding: 1.5rem; font-weight: 600; color: var(--blue-deep);
+  border: 3px dashed var(--blue); border-radius: inherit;
+}
+
+/* ---------- Product cards ---------- */
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1.5rem; }
+.card {
+  display: flex; flex-direction: column; background: #fff; border: 1px solid var(--border);
+  border-radius: var(--radius); overflow: hidden;
+  transition: transform .25s, box-shadow .25s, border-color .25s;
+}
+.card:hover { transform: translateY(-5px); box-shadow: 0 16px 34px rgba(20,87,217,.16); border-color: #a9c6f5; }
+.card-photo { aspect-ratio: 4 / 3; border-radius: 0; }
+.card-body { padding: 1.3rem 1.4rem 1.6rem; }
+.card-body p { color: var(--muted); margin-bottom: 0; }
+.card-cta { background: var(--blue); border-color: var(--blue); justify-content: center; }
+.card-cta h3 { color: #fff; }
+.card-cta .card-body p { color: #dbe6fb; margin-bottom: 1.25rem; }
+.card-cta:hover { border-color: var(--blue-deep); }
+
+/* ---------- Story + owner ---------- */
+.story-statement {
+  margin: 0 0 clamp(3rem, 6vw, 4.5rem); padding: 0 0 0 1.5rem; border-left: 6px solid var(--blue);
+  font-family: var(--font-head); font-size: clamp(1.35rem, 2.8vw, 2rem); font-weight: 700;
+  line-height: 1.3; color: var(--navy); max-width: 54rem;
+}
+.story-statement p { margin: 0; }
+.split-owner { grid-template-columns: .8fr 1.2fr; align-items: start; }
+.owner-photo { aspect-ratio: 4 / 5; box-shadow: 0 20px 44px rgba(10,31,68,.18); }
+.owner-quote {
+  margin: 1.8rem 0 0; padding: 1.4rem 1.6rem; background: var(--sky); border-radius: var(--radius);
+  border-left: 5px solid var(--line-yellow);
+}
+.owner-quote p { font-size: 1.15rem; font-weight: 500; color: var(--navy); margin-bottom: .75rem; }
+.owner-quote footer { font-weight: 600; color: var(--blue-deep); font-size: .95rem; }
+
+/* ---------- Mission / vision ---------- */
+.mv-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 5rem); }
+.mv-item { padding-top: 1.5rem; border-top: 4px solid var(--line-yellow); }
+.mv-item h3 { color: #fff; font-size: 1.6rem; }
+.mv-item p { font-size: 1.25rem; line-height: 1.55; margin: 0; color: #dbe6fb; }
+
+/* ---------- Why choose us ---------- */
+.why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2rem 1.75rem; }
+.why-grid li { padding: 1.6rem 1.4rem; border-radius: var(--radius); border: 1px solid var(--border); transition: border-color .25s, background-color .25s; }
+.why-grid li:hover { border-color: var(--blue); background: var(--sky); }
+.why-grid svg { width: 40px; height: 40px; padding: 9px; border-radius: 12px; background: var(--blue); color: #fff; margin-bottom: 1rem; }
+.why-grid p { color: var(--muted); margin: 0; }
+
+/* ---------- Contact ---------- */
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 3.5rem); align-items: start; }
+.contact-info dl { margin: 0 0 1.5rem; }
+.contact-info dl div { padding: .85rem 0; border-bottom: 1px solid var(--border); }
+.contact-info dt { font-size: .85rem; font-weight: 500; color: var(--muted); }
+.contact-info dd { margin: 0; font-weight: 600; color: var(--navy); font-size: 1.1rem; }
+.contact-actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-bottom: 2rem; }
+.location-box { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 1.3rem 1.5rem; }
+.location-box h3 { font-size: 1.15rem; margin-bottom: .4em; }
+.location-box address { font-style: normal; margin-bottom: .6rem; }
+.location-box a { font-weight: 600; }
+
+.contact-form { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: clamp(1.4rem, 3vw, 2.2rem); box-shadow: 0 14px 34px rgba(20,87,217,.08); }
+.form-note { color: var(--muted); font-size: .98rem; }
+.field { margin-bottom: 1.1rem; }
+.field label { display: block; margin-bottom: .35rem; font-weight: 600; color: var(--navy); }
+.field input, .field textarea {
+  width: 100%; padding: .8rem .95rem; font: inherit; color: var(--ink);
+  border: 2px solid var(--border); border-radius: 10px; background: #fff;
+  transition: border-color .2s, box-shadow .2s;
+}
+.field input:focus, .field textarea:focus { outline: none; border-color: var(--blue); box-shadow: 0 0 0 4px rgba(20,87,217,.15); }
+.field.has-error input, .field.has-error textarea { border-color: #c62828; }
+.error { min-height: 1.2em; margin: .3rem 0 0; font-size: .9rem; color: #b71c1c; }
+.form-status { margin: 1rem 0 0; font-weight: 600; color: #0d6e3a; }
+
+/* ---------- Footer ---------- */
+.site-footer { background: var(--navy); color: #c3d2f0; padding-top: 3.5rem; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2.5rem; padding-bottom: 2.5rem; }
+.footer-brand { font-family: var(--font-head); font-size: 1.4rem; font-weight: 800; color: #fff; margin-bottom: .5rem; }
+.site-footer h2 { font-size: 1.05rem; color: #fff; margin-bottom: .8rem; }
+.site-footer a { color: #fff; text-underline-offset: 3px; }
+.site-footer li { margin-bottom: .4rem; }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,.14); padding: 1.2rem 0 1.6rem; font-size: .92rem; }
+.footer-bottom p { margin: 0; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 920px) {
+  .hero-grid, .split, .split-owner, .contact-grid, .mv-grid { grid-template-columns: 1fr; }
+  .split-owner .owner-photo { max-width: 380px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .footer-grid > :first-child { grid-column: 1 / -1; }
+}
+
+@media (max-width: 860px) {
+  .menu-toggle { display: flex; }
+  .primary-nav {
+    position: absolute; top: var(--header-h); left: 0; right: 0;
+    flex-direction: column; align-items: stretch; gap: 1rem;
+    background: #fff; padding: 1rem 1.25rem 1.5rem; border-bottom: 1px solid var(--border);
+    box-shadow: 0 18px 30px rgba(10,31,68,.14);
+    visibility: hidden; opacity: 0; transform: translateY(-10px);
+    transition: opacity .25s, transform .25s, visibility .25s;
+  }
+  .primary-nav.is-open { visibility: visible; opacity: 1; transform: none; }
+  .primary-nav ul { flex-direction: column; }
+  .primary-nav ul a { padding: .85rem .8rem; }
+  .primary-nav ul a.is-active { box-shadow: inset 4px 0 0 var(--line-yellow); border-radius: 8px; }
+  .btn-call { padding: .95rem 1.2rem; }
+}
+
+@media (max-width: 560px) {
+  .footer-grid { grid-template-columns: 1fr; }
+  .hero-actions .btn, .contact-actions .btn { width: 100%; }
+  .logo-text span { font-size: .72rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .lane-line::before { clip-path: none; }
+}
+
+
+/* =========================================================
+   EYE-CATCHING LAYER
+   Bolder hero, road-sign badge, moving category strip,
+   colour-coded product cards and high-contrast sections.
+   ========================================================= */
+:root { --amber: #f5a300; --coral: #e8412c; --green: #0f9d78; --brown: #b8742a; }
+
+h2 { font-size: clamp(2.2rem, 5vw, 3.6rem); }
+
+/* Road-marking underline used under major headings */
+.section-head h2::after,
+.split-copy h2::after {
+  content: ""; display: block; width: 120px; height: 7px; margin-top: .45em;
+  background: repeating-linear-gradient(90deg, var(--line-yellow) 0 22px, transparent 22px 34px);
+}
+
+/* Chunky, tactile buttons */
+.btn { padding: 1rem 1.7rem; font-size: 1.05rem; }
+.btn-call { background: var(--line-yellow); color: var(--navy); box-shadow: 0 4px 0 #c99a00; padding: .75rem 1.3rem; }
+.btn-call:hover { background: #ffd43b; }
+.btn-primary { box-shadow: 0 5px 0 var(--navy); }
+.btn-primary:hover { box-shadow: 0 7px 0 var(--navy); }
+.btn-whatsapp { box-shadow: 0 5px 0 #08502a; }
+.hero .btn-light { background: var(--line-yellow); color: var(--navy); box-shadow: 0 6px 0 #c99a00; }
+.hero .btn-light:hover { background: #ffd43b; }
+.btn:active { box-shadow: none !important; }
+
+.logo-text strong { font-size: 1.45rem; }
+
+/* ---------- Hero ---------- */
+.hero { padding: clamp(3.5rem, 8vw, 6rem) 0 clamp(7rem, 12vw, 10rem); }
+.hero::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image: radial-gradient(rgba(255,255,255,.16) 1.5px, transparent 1.5px);
+  background-size: 26px 26px;
+  -webkit-mask-image: linear-gradient(90deg, transparent 25%, #000);
+          mask-image: linear-gradient(90deg, transparent 25%, #000);
+}
+.hero::after {
+  content: ""; position: absolute; right: -8%; bottom: -22%; width: min(62vw, 760px); aspect-ratio: 1; pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M24 4 L44 26 L31 26 L31 44 L17 44 L17 26 L4 26 Z' fill='white' fill-opacity='.07'/%3E%3C/svg%3E") no-repeat center / contain;
+}
+.hero-grid { position: relative; z-index: 1; }
+.hero-grid { grid-template-columns: 1.25fr .75fr; }
+.hero h1 { font-size: clamp(2.7rem, 6vw, 4.9rem); line-height: 1; letter-spacing: -0.035em; }
+.hero-badge { background: var(--line-yellow); color: var(--navy); border: 0; font-weight: 700; box-shadow: 0 4px 0 #c99a00; }
+.hero-lead { font-size: clamp(1.15rem, 2.1vw, 1.4rem); color: #eef3ff; }
+
+.hero-visual { position: relative; animation: rise .8s .2s cubic-bezier(.2,.7,.2,1) both; }
+.hero-photo { animation: none; rotate: 2.5deg; border-radius: 22px; border-width: 7px;
+  box-shadow: 16px 16px 0 var(--line-yellow), 0 34px 60px rgba(4,14,38,.5); }
+.road-sign {
+  position: absolute; left: -30px; bottom: -34px; width: 116px; height: 116px; z-index: 2;
+  display: grid; place-items: center; transform: rotate(45deg); border-radius: 16px;
+  background: var(--line-yellow); outline: 3px solid var(--navy); outline-offset: -9px;
+  box-shadow: 0 14px 30px rgba(4,14,38,.45);
+}
+.road-sign span { transform: rotate(-45deg); text-align: center; color: var(--navy); font-weight: 700; font-size: .82rem; line-height: 1; }
+.road-sign strong { display: block; margin-top: 3px; font-family: var(--font-head); font-size: 1.7rem; font-weight: 800; letter-spacing: -0.02em; }
+
+/* ---------- Moving category strip ---------- */
+.ticker-wrap { position: relative; z-index: 3; margin-top: -3.6rem; padding: 1.6rem 0 1.2rem; overflow: hidden; }
+.ticker {
+  width: 104%; margin-left: -2%; transform: rotate(-1.6deg); overflow: hidden; white-space: nowrap;
+  background: var(--line-yellow); color: var(--navy); border-block: 4px solid var(--navy);
+  box-shadow: 0 16px 34px rgba(10,31,68,.3);
+}
+.ticker-track { display: inline-flex; padding: .85rem 0; animation: ticker 32s linear infinite; }
+.ticker-track span {
+  display: inline-flex; align-items: center; padding: 0 1.8rem;
+  font-family: var(--font-head); font-weight: 800; font-size: clamp(1.1rem, 2.4vw, 1.6rem);
+}
+.ticker-track span::after { content: ""; width: 12px; height: 12px; margin-left: 3.6rem; background: var(--navy); transform: rotate(45deg); }
+@keyframes ticker { to { transform: translateX(-50%); } }
+
+#about { padding-top: clamp(2.5rem, 5vw, 4rem); }
+.fact-list li { font-family: var(--font-head); font-size: 1.15rem; }
+
+/* ---------- Product cards ---------- */
+.section-tint { background: linear-gradient(180deg, var(--sky), #dce9fc); }
+.card { --tone: var(--blue); border: 0; border-top: 9px solid var(--tone); border-radius: 18px;
+  box-shadow: 0 10px 28px rgba(10,31,68,.09); }
+.card:hover { transform: translateY(-9px) rotate(-.7deg); box-shadow: 0 24px 46px rgba(10,31,68,.2); }
+.tone-1 { --tone: var(--amber); }
+.tone-2 { --tone: var(--blue); }
+.tone-3 { --tone: var(--coral); }
+.tone-4 { --tone: var(--brown); }
+.tone-5 { --tone: var(--green); }
+.card-photo img { transition: transform .5s ease; }
+.card:hover .card-photo img { transform: scale(1.07); }
+.card-body h3 { font-size: 1.45rem; }
+.card-body h3::before { content: ""; display: inline-block; width: 14px; height: 14px; margin-right: .5rem; border-radius: 4px; background: var(--tone); transform: rotate(45deg); }
+.card-cta { background: linear-gradient(145deg, var(--blue), var(--navy)); border-top-color: var(--line-yellow); }
+.card-cta h3::before { display: none; }
+.card-cta .btn-light { background: var(--line-yellow); color: var(--navy); box-shadow: 0 5px 0 #c99a00; }
+
+/* ---------- Story + owner ---------- */
+.story-statement {
+  position: relative; padding: 4.2rem clamp(1.5rem, 4vw, 3rem) 2.4rem; border: 0; border-radius: 24px;
+  background: linear-gradient(135deg, var(--navy), var(--blue-deep)); max-width: none;
+  font-size: clamp(1.35rem, 2.9vw, 2.15rem); box-shadow: 0 24px 50px rgba(10,31,68,.25);
+}
+.story-statement p { color: #fff; max-width: 58rem; }
+.story-statement::before {
+  content: "\201C"; position: absolute; top: 1.2rem; left: clamp(1.2rem, 3vw, 2.4rem);
+  font-family: var(--font-head); font-size: 7rem; line-height: .6; color: var(--line-yellow);
+}
+.owner-photo { border-radius: 22px; rotate: -1.8deg; border: 6px solid #fff;
+  box-shadow: 16px 16px 0 var(--line-yellow), 0 28px 50px rgba(10,31,68,.25); }
+.owner-quote { background: var(--blue); border-left: 8px solid var(--line-yellow); border-radius: 18px; }
+.owner-quote p { color: #fff; font-family: var(--font-head); font-size: 1.3rem; font-weight: 600; line-height: 1.4; }
+.owner-quote footer { color: var(--line-yellow); }
+
+/* ---------- Mission / vision ---------- */
+.section-dark {
+  background: radial-gradient(700px 360px at 90% 0%, rgba(20,87,217,.55), transparent 70%), var(--navy);
+  padding: clamp(4rem, 9vw, 7rem) 0;
+}
+.mv-item { border-top: 6px dashed var(--line-yellow); padding-top: 1.6rem; }
+.mv-item h3 { color: var(--line-yellow); font-size: clamp(2.1rem, 4.4vw, 3.2rem); font-weight: 800; }
+.mv-item p { font-family: var(--font-head); font-weight: 600; font-size: clamp(1.3rem, 2.4vw, 1.75rem); line-height: 1.35; color: #fff; }
+
+/* ---------- Why choose us ---------- */
+.why-grid li { background: var(--blue); color: #fff; border: 0; border-radius: 22px; padding: 2rem 1.6rem 2.2rem;
+  box-shadow: 0 14px 30px rgba(20,87,217,.25); transition: transform .25s, background-color .25s; }
+.why-grid li:nth-child(2n) { background: var(--navy); box-shadow: 0 14px 30px rgba(10,31,68,.3); }
+.why-grid li:hover { transform: translateY(-8px); background: var(--blue-deep); }
+.why-grid li:nth-child(2n):hover { background: #12306b; }
+.why-grid h3 { color: #fff; font-size: 1.5rem; }
+.why-grid p { color: #dbe6fb; font-size: 1.08rem; }
+.why-grid svg { width: 52px; height: 52px; padding: 12px; border-radius: 16px; background: var(--line-yellow); color: var(--navy); transform: rotate(-6deg); }
+
+/* ---------- Contact ---------- */
+.contact-info dd a { font-family: var(--font-head); font-size: 1.9rem; font-weight: 800; text-decoration: none; color: var(--blue); }
+.contact-form { border: 0; border-top: 9px solid var(--blue); border-radius: 22px; box-shadow: 0 24px 50px rgba(20,87,217,.18); }
+.contact-form h3 { font-size: 1.7rem; }
+.location-box { border-left: 8px solid var(--line-yellow); }
+
+/* ---------- Footer ---------- */
+.site-footer { border-top: 7px dashed var(--line-yellow); }
+.footer-brand { font-size: 1.9rem; }
+
+/* ---------- Small screens ---------- */
+@media (max-width: 920px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .road-sign { left: 6px; bottom: -42px; width: 100px; height: 100px; }
+  .hero-photo { rotate: 1.5deg; box-shadow: 10px 10px 0 var(--line-yellow), 0 24px 44px rgba(4,14,38,.5); }
+  .owner-photo { box-shadow: 10px 10px 0 var(--line-yellow), 0 24px 44px rgba(10,31,68,.25); }
+}
+@media (max-width: 560px) {
+  .hero h1 { font-size: clamp(2.6rem, 13vw, 3.4rem); }
+  .ticker-wrap { margin-top: -3rem; }
+}
+
+</style>
+
+  <!-- Search engine business data. Only facts supplied by the owner are included. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Road Way General Dealer",
+    "founder": { "@type": "Person", "name": "Katleho Mohapi" },
+    "foundingDate": "2024",
+    "telephone": "+26657284466",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Ha Sethuwa, Majoe",
+      "addressLocality": "Semonkong",
+      "addressRegion": "Maseru District",
+      "addressCountry": "LS"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="logo" href="#home" aria-label="Road Way General Dealer, home">
+        <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <rect width="48" height="48" rx="11" fill="currentColor"/>
+          <path d="M24 9 L39 25 L29.5 25 L29.5 39 L18.5 39 L18.5 25 L9 25 Z" fill="#fff"/>
+        </svg>
+        <span class="logo-text">
+          <strong>Road Way</strong>
+          <span>General Dealer</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#products">Our Products</a></li>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+        <a class="btn btn-call" href="tel:+26657284466">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          Call Us
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-badge">Semonkong, Maseru District &middot; Since 2024</p>
+          <h1 id="hero-title">Your Everyday Essentials, Closer to Home.</h1>
+          <p class="hero-lead">Bringing convenience, quality and everyday essentials closer to the people of Semonkong and surrounding communities.</p>
+          <div class="hero-actions">
+            <a class="btn btn-light" href="#products">Explore Our Products</a>
+            <a class="btn btn-outline" href="#contact">Contact Our Shop</a>
+          </div>
+        </div>
+
+        <!--
+          ============================================================
+          IMAGE PLACEHOLDER 1 OF 7: SHOP EXTERIOR
+          Replace the file  images/shop-exterior.jpg  with your photo
+          (same file name, JPG). Landscape photos work best (4:3).
+          ============================================================
+        -->
+        <div class="hero-visual">
+          <figure class="ph hero-photo" data-label="Shop exterior photo&#10;images/shop-exterior.jpg">
+            <img src="images/shop2.jpeg" width="1200" height="900" alt="Outside view of Road Way General Dealer in Semonkong" onerror="this.parentElement.classList.add('is-missing')">
+          </figure>
+          <div class="road-sign" aria-hidden="true"><span>Since<strong>2024</strong></span></div>
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- Decorative moving strip (hidden from screen readers) -->
+    <div class="ticker-wrap" aria-hidden="true">
+      <div class="ticker"><div class="ticker-track"><span>Snacks and groceries</span><span>Drinks and Beverages</span><span>Sweets and ciggerattes</span><span>Biscuits and simbas</span><span>Everyday Essentials</span><span>salts and tin fishes</span><span>Drinks and Beverages</span><span>Sweets and Ciggarates</span><span>matches and  candles</span><span>Everyday Essentials</span><span> paraffin</span><span>sugar and yeast</span><span>Sweets and fruits</span><span>Biscuits and simbas</span><span>Everyday Essentials</span><span>Snacks</span><span>Drinks and Beverages</span><span>Sweets and fruits</span><span>Biscuits and simbas</span><span>Everyday Essentials</span></div></div>
+    </div>
+
+    <!-- ===================== ABOUT US ===================== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container split">
+        <div class="split-copy">
+          <h2 id="about-title">A neighbourhood shop for the people of Semonkong</h2>
+          <p><strong>Road Way General Dealer</strong> is a local retail shop and small goods supermarket owned by Katleho Mohapi, a young Mosotho entrepreneur. We opened in 2024 to make daily shopping simpler for the families around us.</p>
+          <p>You will find us in <strong>Semonkong, Ha Sethuwa, Majoe, Maseru District, Lesotho</strong>. We stock sugar and snacks, drinks, sweets and salt, biscuits, everyday household essentials and other small grocery and convenience items.</p>
+          <p>People in rural communities often travel long distances for basic goods. We exist to shorten that trip: reliable products, close to home, from a shop that knows its customers.</p>
+          <ul class="fact-list">
+            <li><span>Opened</span> 2024</li>
+            <li><span>Owner</span> Katleho Mohapi</li>
+            <li><span>Where</span> Semonkong, Ha Sethuoa, Majoe</li>
+          </ul>
+        </div>
+
+        <!--
+          ============================================================
+          IMAGE PLACEHOLDER 2 OF 7: SHOP INTERIOR
+          Replace the file  images/shop-interior.jpg  with your photo.
+          ============================================================
+        -->
+        <figure class="ph split-photo" data-label="Shop interior photo&#10;images/shop-interior.jpg">
+          <img src="images/shop2.jpeg" width="1200" height="900" loading="lazy" alt="Shelves and products inside Road Way General Dealer" onerror="this.parentElement.classList.add('is-missing')">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================== OUR PRODUCTS ===================== -->
+    <section class="section section-tint" id="products" aria-labelledby="products-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="products-title">What we sell</h2>
+          <p>Five everyday categories, all under one roof. Ask in the shop or call us to check what is on the shelf today.</p>
+        </div>
+
+        <div class="card-grid">
+
+          <!-- IMAGE PLACEHOLDER 3 OF 7: SIMBA SNACKS. Replace images/simba.jpg -->
+          <article class="card tone-1">
+            <figure class="ph card-photo" data-label="Simba snacks photo&#10;images/simba.jpg">
+              <img src="images/shop1.jpeg" width="800" height="600" loading="lazy" alt="Simba snacks and crisps" onerror="this.parentElement.classList.add('is-missing')">
+            </figure>
+            <div class="card-body">
+              <h3>Snacks and groceries</h3>
+              <p>Simba snacks and fruits, road trips and sharing at home.</p>
+            </div>
+          </article>
+
+          <!-- IMAGE PLACEHOLDER 4 OF 7: DRINKS. Replace images/drinks.jpg -->
+          <article class="card tone-2">
+            <figure class="ph card-photo" data-label="Drinks photo&#10;images/drinks.jpg">
+              <img src="images/shop1.jpeg" width="800" height="600" loading="lazy" alt="Soft drinks and beverages" onerror="this.parentElement.classList.add('is-missing')">
+            </figure>
+            <div class="card-body">
+              <h3>Drinks and Beverages</h3>
+              <p> drinks and other beverages to quench your thirst.</p>
+            </div>
+          </article>
+
+          <!-- IMAGE PLACEHOLDER 5 OF 7: SWEETS AND CHOCOLATES. Replace images/sweets.jpg -->
+          <article class="card tone-3">
+            <figure class="ph card-photo" data-label="Sweets and chocolates photo&#10;images/sweets.jpg">
+              <img src="images/shop1.jpeg" width="800" height="600" loading="lazy" alt="Sweets and chocolates" onerror="this.parentElement.classList.add('is-missing')">
+            </figure>
+            <div class="card-body">
+              <h3>Sweets and biscuits</h3>
+              <p>Sweets , gifts and little celebrations.</p>
+            </div>
+          </article>
+
+          <!-- Biscuits use the shared "products" photo. You can add images/biscuits.jpg later and change the src below. -->
+          <article class="card tone-4">
+            <figure class="ph card-photo" data-label="Biscuits photo&#10;images/products.jpg">
+              <img src="images/shop1.jpeg" width="800" height="600" loading="lazy" alt="Biscuits and treats" onerror="this.parentElement.classList.add('is-missing')">
+            </figure>
+            <div class="card-body">
+              <h3>biscuits and matches</h3>
+              <p>Biscuits for tea time,matches for fire</p>
+            </div>
+          </article>
+
+          <!-- IMAGE PLACEHOLDER 6 OF 7: OTHER PRODUCTS. Replace images/products.jpg -->
+          <article class="card tone-5">
+            <figure class="ph card-photo" data-label="Other products photo&#10;images/products.jpg">
+              <img src="images/shop1.jpeg" width="800" height="600" loading="lazy" alt="Everyday household essentials and grocery items" onerror="this.parentElement.classList.add('is-missing')">
+            </figure>
+            <div class="card-body">
+              <h3>Everyday Essentials</h3>
+              <p>Household essentials and other small grocery and convenience items.</p>
+            </div>
+          </article>
+
+          <article class="card card-cta">
+            <div class="card-body">
+              <h3>Looking for something else?</h3>
+              <p>Call or message us on WhatsApp and we will tell you whether we have it.</p>
+              <a class="btn btn-light" href="https://wa.me/26657284466" target="_blank" rel="noopener">Ask on WhatsApp</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== OUR STORY + OWNER ===================== -->
+    <section class="section" id="story" aria-labelledby="story-title">
+      <div class="container">
+        <blockquote class="story-statement">
+          <p>Big dreams start with small steps. Road Way General Dealer was established in 2024 with one simple mission: bringing everyday essentials closer to our community. We believe that convenience should reach everyone, regardless of where they live.</p>
+        </blockquote>
+
+        <div class="split split-owner">
+          <!--
+            ============================================================
+            IMAGE PLACEHOLDER 7 OF 7: OWNER PORTRAIT
+            Replace the file  images/owner.jpg  with Katleho's photo.
+            A portrait (tall) photo works best (roughly 4:5).
+            ============================================================
+          -->
+          <figure class="ph owner-photo" data-label="Owner photo: Katleho Mohapi&#10;images/owner.jpg">
+            <img src="images/owner.jpeg" width="900" height="1100" loading="lazy" alt="Katleho Mohapi, owner of Road Way General Dealer" onerror="this.parentElement.classList.add('is-missing')">
+          </figure>
+
+          <div class="split-copy">
+            <h2 id="story-title">Meet the Young Entrepreneur Behind Road Way.</h2>
+            <p>Katleho Mohapi is a young Mosotho businessman who started Road Way General Dealer in 2024. He is driven by a passion for entrepreneurship and a simple observation: people in rural communities should not have to travel far for everyday goods.</p>
+            <p>That commitment shapes everything about the shop. Katleho wants to keep growing the business, serve more families and, in time, become a major entrepreneur in Lesotho who creates opportunities for others.</p>
+            <blockquote class="owner-quote">
+              <p>I believe that every great business starts with a vision. My dream is to grow Road Way into a business that creates opportunities, serves communities and contributes to the development of Lesotho.</p>
+              <footer>Katleho Mohapi, Owner</footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MISSION AND VISION ===================== -->
+    <section class="section section-dark" id="mission" aria-labelledby="mission-title">
+      <div class="container">
+        <h2 id="mission-title" class="visually-hidden">Our mission and vision</h2>
+        <div class="mv-grid">
+          <div class="mv-item">
+            <h3>My Mission</h3>
+            <p>To make everyday essential goods accessible and convenient for people in rural communities by bringing products closer to their homes.</p>
+          </div>
+          <div class="mv-item">
+            <h3>My Vision</h3>
+            <p>To grow Road Way into a recognised and successful retail business in Lesotho, expanding opportunities and making a positive difference in communities.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WHY CHOOSE US ===================== -->
+    <section class="section" id="why" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="why-title">Why shop with Road Way</h2>
+        </div>
+        <ul class="why-grid">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2 3 9v12h6v-7h6v7h6V9z"/></svg>
+            <h3>Convenience</h3>
+            <p>Everyday goods closer to home.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm0 2c-3.3 0-8 1.7-8 5v2h16v-2c0-3.3-4.7-5-8-5Z"/></svg>
+            <h3>Accessibility</h3>
+            <p>Serving the people of rural communities.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 5 6.3 5c2 0 3.7 1.1 4.7 2.7C12 6.1 13.700 5 15.700 5 19 5 21.100 8.400 19.600 11.800 19.500 11.900 12 21 12 21Z"/></svg>
+            <h3>Community Focus</h3>
+            <p>A business built around local needs.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="m3 17 6-6 4 4 8-8v5h2V3h-9v2h5l-6 6-4-4-8 8z"/></svg>
+            <h3>Entrepreneurial Growth</h3>
+            <p>A young business with a vision for the future.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT US ===================== -->
+    <section class="section section-tint" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="contact-title">Visit us or get in touch</h2>
+          <p>The quickest way to reach the shop is a call or a WhatsApp message.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <dl>
+              <div><dt>Business</dt><dd>Road Way General Dealer</dd></div>
+              <div><dt>Owner</dt><dd>Katleho Mohapi</dd></div>
+              <div><dt>Location</dt><dd>Semonkong, Ha Sethuwa, Majoe, Maseru District, Lesotho</dd></div>
+              <div><dt>Phone</dt><dd><a href="tel:+26657284466">57284466</a></dd></div>
+            </dl>
+            <div class="contact-actions">
+              <a class="btn btn-primary" href="tel:+26657284466">Call 57284466</a>
+              <a class="btn btn-whatsapp" href="https://wa.me/26657284466" target="_blank" rel="noopener">Chat on WhatsApp</a>
+            </div>
+
+            <div class="location-box">
+              <h3>Find the shop</h3>
+              <address>Semonkong, Ha Sethuwa, Majoe,<br>Maseru District, Lesotho</address>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Semonkong+Lesotho" target="_blank" rel="noopener">Open Semonkong in Google Maps</a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <h3>Send us a message</h3>
+            <p class="form-note">Fill this in and tap send. WhatsApp opens with your message ready to go.</p>
+
+            <div class="field">
+              <label for="name">Your name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+              <p class="error" id="name-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="phone">Phone number</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" required aria-describedby="phone-error">
+              <p class="error" id="phone-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" required aria-describedby="subject-error">
+              <p class="error" id="subject-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required aria-describedby="message-error"></textarea>
+              <p class="error" id="message-error" role="alert"></p>
+            </div>
+
+            <button class="btn btn-primary btn-block" type="submit">Send via WhatsApp</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">Road Way General Dealer</p>
+        <p>A local retail shop in Semonkong, bringing everyday essentials closer to rural communities since 2024.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <h2>Quick links</h2>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#products">Our Products</a></li>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Find us</h2>
+        <p><a href="tel:+26657284466">57284466</a></p>
+        <p>Semonkong, Ha Sethuwa, Majoe,<br>Maseru District, Lesotho</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>Copyright &copy; 2026 Road Way General Dealer. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+/* =========================================================
+   ROAD WAY GENERAL DEALER: site behaviour (vanilla JavaScript)
+   ========================================================= */
+(function () {
+  "use strict";
+
+  // ---- Settings you may want to edit ----
+  var WHATSAPP_NUMBER = "26657284466"; // international format, no + or spaces
+  var BUSINESS_NAME = "Road Way General Dealer";
+
+  var header = document.querySelector(".site-header");
+  var toggle = document.querySelector(".menu-toggle");
+  var nav = document.getElementById("primary-nav");
+  var navLinks = nav ? nav.querySelectorAll("ul a") : [];
+
+  /* ---------- Mobile menu ---------- */
+  function setMenu(open) {
+    if (!toggle || !nav) return;
+    nav.classList.toggle("is-open", open);
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  }
+
+  if (toggle && nav) {
+    toggle.addEventListener("click", function () {
+      setMenu(toggle.getAttribute("aria-expanded") !== "true");
+    });
+
+    // Close the menu after choosing a link or the Call button
+    nav.addEventListener("click", function (e) {
+      if (e.target.closest("a")) setMenu(false);
+    });
+
+    // Close with the Escape key
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
+        setMenu(false);
+        toggle.focus();
+      }
+    });
+
+    // Reset when the window grows back to desktop size
+    window.addEventListener("resize", function () {
+      if (window.innerWidth > 860) setMenu(false);
+    });
+  }
+
+  /* ---------- Header shadow after scrolling ---------- */
+  function onScroll() {
+    if (header) header.classList.toggle("is-scrolled", window.scrollY > 8);
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- Smooth scrolling for in-page links ----------
+     CSS already smooths the scroll; this keeps the address bar
+     tidy and moves keyboard focus to the target section. */
+  document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+    link.addEventListener("click", function (e) {
+      var id = link.getAttribute("href");
+      if (id.length < 2) return;
+      var target = document.querySelector(id);
+      if (!target) return;
+      e.preventDefault();
+      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+      if (history.pushState) history.pushState(null, "", id);
+      if (!target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1");
+      target.focus({ preventScroll: true });
+    });
+  });
+
+  /* ---------- Highlight the current section in the menu ---------- */
+  var sectionMap = {};
+  navLinks.forEach(function (a) { sectionMap[a.getAttribute("href").slice(1)] = a; });
+
+  if ("IntersectionObserver" in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        navLinks.forEach(function (a) { a.classList.remove("is-active"); a.removeAttribute("aria-current"); });
+        var active = sectionMap[entry.target.id];
+        if (active) { active.classList.add("is-active"); active.setAttribute("aria-current", "true"); }
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+
+    Object.keys(sectionMap).forEach(function (id) {
+      var section = document.getElementById(id);
+      if (section) observer.observe(section);
+    });
+  }
+
+  /* ---------- Missing-image fallback (double safety) ----------
+     index.html already handles errors inline; this catches images
+     that failed before the script loaded. */
+  document.querySelectorAll(".ph img").forEach(function (img) {
+    if (img.complete && img.naturalWidth === 0) img.parentElement.classList.add("is-missing");
+  });
+
+  /* ---------- Contact form: validation + WhatsApp ---------- */
+  var form = document.getElementById("contact-form");
+  if (!form) return;
+
+  var status = document.getElementById("form-status");
+
+  var rules = {
+    name: function (v) {
+      return v.length >= 2 ? "" : "Enter your name (at least 2 characters).";
+    },
+    phone: function (v) {
+      var digits = v.replace(/[\s\-()+]/g, "");
+      if (!/^\d+$/.test(digits)) return "Use numbers only, for example 57284466.";
+      return digits.length >= 7 && digits.length <= 15 ? "" : "Enter a valid phone number (7 to 15 digits).";
+    },
+    subject: function (v) {
+      return v.length >= 3 ? "" : "Enter a subject (at least 3 characters).";
+    },
+    message: function (v) {
+      return v.length >= 10 ? "" : "Write a message of at least 10 characters.";
+    }
+  };
+
+  function validateField(input) {
+    var rule = rules[input.name];
+    var field = input.closest(".field");
+    var errorEl = document.getElementById(input.name + "-error");
+    var msg = rule ? rule(input.value.trim()) : "";
+    errorEl.textContent = msg;
+    field.classList.toggle("has-error", Boolean(msg));
+    input.setAttribute("aria-invalid", msg ? "true" : "false");
+    return !msg;
+  }
+
+  var inputs = form.querySelectorAll("input, textarea");
+  inputs.forEach(function (input) {
+    input.addEventListener("blur", function () { validateField(input); });
+    input.addEventListener("input", function () {
+      if (input.closest(".field").classList.contains("has-error")) validateField(input);
+    });
+  });
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    status.textContent = "";
+
+    var firstInvalid = null;
+    inputs.forEach(function (input) {
+      if (!validateField(input) && !firstInvalid) firstInvalid = input;
+    });
+
+    if (firstInvalid) {
+      firstInvalid.focus();
+      status.style.color = "#b71c1c";
+      status.textContent = "Please fix the highlighted fields and try again.";
+      return;
+    }
+
+    var text =
+      "Hello " + BUSINESS_NAME + ",\n\n" +
+      "Name: " + form.elements["name"].value.trim() + "\n" +
+      "Phone: " + form.elements["phone"].value.trim() + "\n" +
+      "Subject: " + form.elements["subject"].value.trim() + "\n\n" +
+      form.elements["message"].value.trim();
+
+    var url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(text);
+    var win = window.open(url, "_blank");
+    if (win) { try { win.opener = null; } catch (err) { /* ignore */ } }
+
+    status.style.color = "#0d6e3a";
+    if (win) {
+      status.textContent = "WhatsApp is opening with your message. Tap send there to deliver it.";
+      form.reset();
+    } else {
+      // Pop-up blocked: give the person a direct link instead
+      status.innerHTML = 'Your browser blocked the pop-up. <a href="' + url + '" target="_blank" rel="noopener">Open WhatsApp with your message</a>.';
+    }
+  });
+})();
+
+</script>
+</body>
+</html>
